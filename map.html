@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Интерактивная карта</title>
+<style>
+  body {
+    margin: 0;
+    background: #111;
+    display: flex;
+    justify-content: center;
+  }
+
+  svg {
+    width: 100%;
+    max-width: 1280px;
+    height: auto;
+  }
+
+  .zone {
+    fill: transparent;
+    cursor: pointer;
+  }
+
+ .zone {
+  fill: rgba(255,0,0,0.3); /* вместо transparent */
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<svg viewBox="0 0 1280 576">
+  <!-- Фон -->
+  <image href="map.png" width="1280" height="576"/>
+
+  <!-- Зона 1 -->
+  <a href="https://vk.me/join/WFzvlEZfAgf3JxondRGfULVBHlAam/j0wJc=" target="_blank">
+    <rect class="zone" x="465" y="70" width="120" height="170"/>
+  </a>
+  <!-- Зона 2 -->
+  <a href="https://vk.me/join/WFzvlEZfAgf3JxondRGfULVBHlAam/j0wJc=" target="_blank">
+     <rect class="zone" x="910" y="211" width="80" height="160"/>
+  </a>
+</svg>
+
+
+
+
